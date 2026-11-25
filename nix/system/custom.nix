@@ -22,6 +22,13 @@
   # Fingerprint reader
   services.fprintd.enable = true;
 
+  # enable "Preserve Battery Health" 80% charge limit
+  # (but let manually setting it to "Maximize Charge" survive a reboot)
+  systemd.tmpfiles.rules = [
+    "d /var/lib/upower 0755 root root -"
+    "f /var/lib/upower/charging-threshold-status 0644 root root - 1"
+  ];
+
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
     "1password" "vivaldi"
   ];
