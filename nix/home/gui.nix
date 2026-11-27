@@ -41,6 +41,9 @@
     # media
     spotify
     vlc
+
+    # misc
+    gnome-pomodoro
   ];
 
   programs.vivaldi = {
@@ -157,6 +160,13 @@
     #  picture-uri = "file:///path/to/light.png";
     #  picture-uri-dark = "file:///path/to/dark.png";
     #};
-  };
+
+    # other apps
+
+    "org/gnome/pomodoro/preferences" = {
+      enabled-plugins = [ "dark-theme" "sounds" ];
+    };
+
+  }; # /dconf-settings
 
 }
