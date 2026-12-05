@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ pkgs, mylib, ... }:
 {
   home.shellAliases = {
     # code review: https://github.com/oxidecomputer/skepsis
@@ -40,7 +40,7 @@
   programs.go = {
     enable = true;
     env = {
-      GOPATH = [ "${config.home.homeDirectory}/go" ];
+      GOPATH = [ "${mylib.var.homeDir}/go" ];
       GOPRIVATE = [
         "github.com/hashicorp"
       ];

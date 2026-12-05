@@ -1,5 +1,14 @@
 { pkgs, username, ... }:
+let
+  # shared vars and functions - TODO: put this in a lib.nix, somehow...?
+  var = {
+    homeDir = "/home/${username}";
+    repo = "/home/${username}/dotfiles/nix";
+  };
+in
 {
+  _module.args.mylib = { var = var; };
+
   imports = [
     ./shell.nix
     ./nvim.nix
@@ -11,7 +20,7 @@
   ];
 
   home.username = username;
-  home.homeDirectory = "/home/${username}";
+  home.homeDirectory = var.homeDir;
 
   # stateVersion pins the format/behavior of home-manager's *own* internal
   # state (not your packages) to whatever was current when you started using
@@ -30,7 +39,7 @@
     enable = true;
     clean.enable = true;
     clean.extraArgs = "--keep-since 4d --keep 3";
-    flake = "/home/${username}/dotfiles/nix"; # sets NH_FLAKE var
+    flake = var.repo; # sets NH_FLAKE var
   };
 
   fonts.fontconfig.enable = true;
