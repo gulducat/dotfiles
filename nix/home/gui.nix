@@ -104,6 +104,10 @@
       "wm/preferences/resize-with-right-button" = true;
     };
 
+    "org/gnome/mutter" = {
+      attach-modal-dialogs = false; # let app modals float freely
+    };
+
     "org/gnome/shell" = {
       favorite-apps = [
         "slack.desktop"
@@ -165,6 +169,10 @@
 
     "org/gnome/pomodoro/preferences" = {
       enabled-plugins = [ "dark-theme" "sounds" ];
+    };
+
+    "org/gnome/nautilus/preferences" = {
+      default-folder-viewer = "list-view";
     };
 
   }; # /dconf-settings

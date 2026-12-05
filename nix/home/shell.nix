@@ -5,6 +5,7 @@ let
 in
 {
   home.sessionPath = [
+    "${config.xdg.binHome}" # ~/.local/bin
     "${config.home.homeDirectory}/go/bin"
   ];
 

@@ -87,8 +87,8 @@ vim.opt.foldmethod = 'syntax'
 vim.opt.foldlevel = 2
 
 vim.opt.expandtab = true
-vim.opt.shiftwidth = 4
-vim.opt.tabstop = 4
+vim.opt.shiftwidth = 2
+vim.opt.tabstop = 2
 
 -- splash screen
 
@@ -120,7 +120,7 @@ dash.section.buttons.val = {
   -- https://www.nerdfonts.com/cheat-sheet
   dash.button("i",  " " .. " New",     ":Alpha <CR> :startinsert <CR>"), -- TODO: not quite
   dash.button("\\fo", "󰥔 " .. " Recent",  ":Telescope oldfiles <CR>"),
-  dash.button("\\fj", " " .. " History", ":Telescope jumplist <CR>"),
+  dash.button("\\fj", " " .. " History", ":Telescope jumplist <CR>"),
   dash.button("\\fc", "󰊢 " .. " Changes", ":Telescope git_status <CR>"),
   dash.button("\\ff", " " .. " Files",   ":Telescope find_files <CR>"),
   dash.button("\\fg", "󰍉 " .. " Words",   ":Telescope live_grep <CR>"),

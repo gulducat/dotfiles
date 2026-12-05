@@ -33,6 +33,8 @@
     "1password" "vivaldi"
   ];
 
+  services.sshd.enable = true;
+
   environment.systemPackages = with pkgs; [
     fastfetch
     tmux
