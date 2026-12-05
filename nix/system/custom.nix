@@ -96,4 +96,13 @@
   # https://wiki.nixos.org/wiki/Mullvad_VPN
   services.mullvad-vpn.enable = true;
   services.mullvad-vpn.gui.enable = true;
+
+  # https://wiki.nixos.org/wiki/Virt-manager
+  users.users.koalia.extraGroups = [ "libvirtd" "dialout" ];
+  virtualisation.libvirtd = {
+    enable = true;
+    qemu.vhostUserPackages = [ pkgs.virtiofsd ]; # for FS mounting/sharing
+  };
+  programs.virt-manager.enable = true;
+  networking.firewall.trustedInterfaces = [ "virbr0" ];
 }
