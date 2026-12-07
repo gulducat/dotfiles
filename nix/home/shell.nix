@@ -40,8 +40,12 @@ in
       gnumake
       lsof
       socat
-      unzip
       wl-clipboard
+
+      # archives
+      p7zip
+      rar # unfree
+      zip
 
       # fancy
       bat

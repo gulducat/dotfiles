@@ -56,6 +56,8 @@
 
   "base_keymap": "JetBrains",
 
+  "which_key": {"enabled": true},
+
   "vim_mode": true,
   "vim": {
     "toggle_relative_line_numbers": true,
@@ -103,6 +105,7 @@
     "nix": true,
     "lua": true,
     "toml": true,
+    "xml": true,
     "svelte": true,
     "gdscript": true,
     "godot": true,

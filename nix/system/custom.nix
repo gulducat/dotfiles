@@ -105,4 +105,6 @@
   };
   programs.virt-manager.enable = true;
   networking.firewall.trustedInterfaces = [ "virbr0" ];
+
+  services.fwupd.enable = true;
 }

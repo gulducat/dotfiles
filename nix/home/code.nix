@@ -23,7 +23,6 @@
     lua-language-server
     nixd
     ruff # python linter / language server
-    typescript-language-server
     #uv
     #godot
 
@@ -54,7 +53,9 @@
    extraPackages = with pkgs; [
      nil nixd
      lua-language-server
+     lemminx # xml
      go gopls delve
+     typescript package-version-server
    ];
    # user settings in files/zed/
   };

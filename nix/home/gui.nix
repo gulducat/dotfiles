@@ -4,6 +4,7 @@
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
     "corefonts"
     "discord" "discord-unwrapped"
+    "rar"
     "slack"
     "spotify"
     "vivaldi"

@@ -148,9 +148,10 @@ require("alpha").setup(dash.config)
 ----------
 
 -- language servers
+-- https://github.com/neovim/nvim-lspconfig
 vim.lsp.enable('nixd')
 vim.lsp.enable('ruff') -- python
-vim.lsp.enable('ts_ls') -- typescript
+vim.lsp.enable('tsc') -- typescript
 vim.lsp.enable('rust_analyzer')
 
 -- neovim + lua for editing this very file
