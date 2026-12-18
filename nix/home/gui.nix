@@ -17,11 +17,9 @@
     # TODO: dropbox
 
     # english words
-    calibre-no-speech # base calibre has a huge japanese tts lib...
     pandoc
     #onlyoffice-desktopeditors
     #euro-office-desktopeditors # gtk2... https://github.com/ONLYOFFICE/DesktopEditors/issues/2549
-    libreoffice
     hunspell
     hunspellDicts.en_US
     hyphenDicts.en_US
@@ -36,7 +34,6 @@
 
     # social
     discord
-    slack
     zoom-us
 
     # media
@@ -46,19 +43,6 @@
     # misc
     gnome-pomodoro
   ];
-
-  programs.vivaldi = {
-    enable = true;
-    commandLineArgs = [
-      "--disable-features=AutofillSavePaymentMethods"
-    ];
-    extensions = [
-      { id = "aeblfdkhhhdcdjpifhhbdiojplfjncoa"; } # 1password
-      { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # dark reader
-      { id = "ddkjiahejlhfcafbddmgiahcphecmpfh"; } # ublock origin lite
-      { id = "ldgfbffkinooeloadekpmfoklnobpien"; } # raindrop.io bookmarks
-    ];
-  };
 
   # https://nix-community.github.io/home-manager/options/home-manager/programs/gnome-shell.html
   # equiv: dconf.settings."org/gnome/shell"
