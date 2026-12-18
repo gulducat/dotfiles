@@ -23,9 +23,15 @@ let
   '';
 in
 {
+  home.sessionVariables = {
+    # ibm puts bs in gitconfig, both ~ and /etc
+    GIT_CONFIG_GLOBAL = "${mylib.var.homeDir}/.gitconfig-bespoke";
+    GIT_CONFIG_NOSYSTEM = "1";
+  };
+
   # ~
   home.file = lib.mapAttrs (_: src: { source = mkLink src; }) {
-    ".gitconfig" = "files/gitconfig";
+    ".gitconfig-bespoke" = "files/gitconfig";
     ".bashrc.d" = "files/bashrc.d";
     "code/go/Makefile" = "files/go-Makefile";
   };
